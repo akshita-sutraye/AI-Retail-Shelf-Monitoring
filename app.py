@@ -11,8 +11,8 @@ st.set_page_config(page_title="Shelf Monitor", layout="wide")
 st.title("AI Retail Shelf Monitoring")
 
 MODELS = {
-    "Transfer learning": "models/transfer_best.pt",
-    "From scratch": "models/scratch_best.pt",
+    "Transfer learning": "transfer_best.pt",
+    "From scratch": "scratch_best.pt",
 }
 
 @st.cache_resource          # load each model only once
